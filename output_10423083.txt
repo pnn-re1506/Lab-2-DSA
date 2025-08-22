@@ -1,0 +1,6 @@
+19
+A B D F G
+13
+A B D E G
+8
+A D F G
